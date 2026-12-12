@@ -41,6 +41,9 @@ As a bonus, we have 4 pre-built color palettes for you.
 
 ## Changelog
 
+### 2.0.1
+* Forgot about the Theme Check, Oops! Changed to "wpsocial" in social definitions.
+
 ### 2.0.0
 * Added waterfall layout option.
 * Fixed various visual glitches.

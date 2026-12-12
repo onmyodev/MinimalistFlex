@@ -12,7 +12,7 @@ $social_platforms = [
     'reddit' => esc_html__( 'Reddit', 'minimalistflex' ),
     'qq' => esc_html__( 'QQ', 'minimalistflex' ),
     'zhihu' => esc_html__( 'Zhihu', 'minimalistflex' ),
-    'wordpress' => esc_html__( 'WordPress', 'minimalistflex' ),
+    'wpsocial' => esc_html__( 'WordPress', 'minimalistflex' ),
     'mastodon' => esc_html__( 'Mastodon', 'minimalistflex' ),
     'github' => esc_html__( 'GitHub', 'minimalistflex' ),
 ];
@@ -35,7 +35,7 @@ $social_platforms_icon_name = [
     'reddit' => 'reddit-fill',
     'qq' => 'qq-fill',
     'zhihu' => 'zhihu-fill',
-    'wordpress' => 'wordpress-fill',
+    'wpsocial' => 'wordpress-fill',
     'mastodon' => 'mastodon-fill',
     'github' => 'github-fill',
     'wechat' => 'wechat-fill',

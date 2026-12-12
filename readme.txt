@@ -1,5 +1,5 @@
 === MinimalistFlex ===
-Stable tag:        2.0.0
+Stable tag:        2.0.1
 Contributors:      frank419
 Tags:              two-columns ,left-sidebar, right-sidebar, custom-colors, custom-logo, custom-menu, editor-style, featured-images, flexible-header, footer-widgets, sticky-post, theme-options, translation-ready, blog
 Tested up to:      7.2
@@ -49,6 +49,9 @@ changed.
 As a bonus, we have 4 pre-built color palettes for you.
 
 == Changelog ==
+
+= 2.0.1 =
+* Forgot about the Theme Check, Oops! Changed to "wpsocial" in social definitions.
 
 = 2.0.0 =
 * Added waterfall layout option.
