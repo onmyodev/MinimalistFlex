@@ -79,7 +79,10 @@ add_action( 'after_setup_theme', 'minimalistflex_migrate_options' );
 
 function minimalistflex_enqueue_files() {
     wp_enqueue_script( 'comment-reply' );
-    wp_enqueue_style( 'style', get_stylesheet_uri() );
+    wp_enqueue_style( 'style', get_stylesheet_uri(), array(), wp_get_theme()->get( 'Version' ) );
+    if ( is_front_page() && is_home() && ( is_customize_preview() || get_theme_mod( 'minimalistflex_layout_home_waterfall', 'no' ) === 'yes' ) ) {
+        wp_enqueue_script( 'minimalistflex-waterfall', get_template_directory_uri() . '/js/waterfall.js', array(), wp_get_theme()->get( 'Version' ), true );
+    }
 	wp_enqueue_style( 'dashicons' );
 	wp_enqueue_style( 'minimalistflex-remixicon', get_template_directory_uri() . '/css/remixicon/remixicon.css' );
     wp_enqueue_script( 'minimalistflex-script', get_template_directory_uri() . '/js/menu.js', array('jquery'), null, true);
@@ -97,7 +100,6 @@ function minimalistflex_enqueue_preview_files() {
 add_action( 'customize_preview_init', 'minimalistflex_enqueue_preview_files' );
 
 function minimalistflex_enqueue_customizer_files() {
-	wp_enqueue_style( 'minimalistflex-beta-feature-style', get_template_directory_uri() . '/css/beta-feature.css' );
 	wp_enqueue_script( 'minimalistflex-customizer-script', get_template_directory_uri() . '/js/customizer.js', array('jquery', 'customize-controls'), null, true);
 }
 
@@ -271,10 +273,6 @@ function minimalistflex_is_thumbnail_fixed() {
 
 function minimalistflex_is_front_page_static() {
 	return get_option( 'show_on_front' ) === 'page';
-}
-
-function minimalistflex_is_beta_feature_enabled() {
-	return get_theme_mod( 'minimalistflex_beta_feature_enabled', 'no' ) === 'yes';
 }
 
 function minimalistflex_get_template_name( $post_format ) {

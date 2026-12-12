@@ -41,6 +41,10 @@ As a bonus, we have 4 pre-built color palettes for you.
 
 ## Changelog
 
+### 2.0.0
+* Added waterfall layout option.
+* Fixed various visual glitches.
+
 ### 1.6
 * New widget area
 * Post formats support

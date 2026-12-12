@@ -661,7 +661,7 @@ function minimalistflex_customize_register( $wp_customize ) {
         'type' => 'theme_mod',
         'capability' => 'edit_theme_options',
         'transport' => 'refresh',
-        'default' => 'no',
+        'default' => '',
         'sanitize_callback' => 'esc_html'
     ) );
     $wp_customize -> add_setting( 'minimalistflex_interface_comment_count', Array(
@@ -733,13 +733,6 @@ function minimalistflex_customize_register( $wp_customize ) {
         'default' => 'no',
         'sanitize_callback' => 'minimalistflex_sanitize_radio_cb'
     ) );
-    $wp_customize -> add_setting( 'minimalistflex_beta_feature_enabled', Array(
-        'type' => 'theme_mod',
-        'capability' => 'edit_theme_options',
-        'transport' => 'refresh',
-        'default' => 'no',
-        'sanitize_callback' => 'minimalistflex_sanitize_radio_cb'
-    ) );
 
     // Start binding controls (UI).
     $wp_customize -> add_control( 'minimalistflex_header_link', Array(
@@ -788,8 +781,7 @@ function minimalistflex_customize_register( $wp_customize ) {
         'choices' => Array(
             'yes' => esc_html__( 'Yes', 'minimalistflex' ),
             'no' => esc_html__( 'No', 'minimalistflex' )
-        ),
-        'active_callback' => 'minimalistflex_is_beta_feature_enabled'
+        )
     ) );
     $wp_customize -> add_control( 'minimalistflex_layout_home_excerpt_mode', Array(
         'type' => 'radio',
